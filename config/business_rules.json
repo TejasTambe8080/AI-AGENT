@@ -1,0 +1,27 @@
+{
+    "rules": {
+        "sales": {
+            "target_threshold": 80,
+            "product_min_units": 5,
+            "status": ["Booked", "Cancelled", "Hold", "In Progress"]
+        },
+        "collections": {
+            "target_threshold": 85,
+            "overdue_days_threshold": 30,
+            "risk_amount_threshold": 500000
+        },
+        "construction": {
+            "delay_threshold": 15,
+            "cost_overrun_threshold": 10,
+            "progress_target": 80
+        },
+        "cashflow": {
+            "ratio_threshold": 0.8,
+            "negative_cashflow_threshold": 0
+        },
+        "escalation": {
+            "sales_collections": true,
+            "sales_construction": true
+        }
+    }
+}
